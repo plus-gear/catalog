@@ -77,7 +77,9 @@ const icon=a=>a.logo?el('img',{className:'icon',src:a.logo+'?v='+a.tag,alt:''}):
 const mb=n=>n>=1048576?(n/1048576).toFixed(n<10485760?1:0)+'MB':Math.max(1,Math.round(n/1024))+'KB';
 const list=(t,items)=>el(t,{},...items.map(x=>el('li',{textContent:x})));
 fetch('apps.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()}).then(d=>{
-  d.apps=d.apps.filter(a=>!a.hidden);
+  // 숨긴 앱은 목록에서 빼고, 전용 링크(#앱ID)로 들어온 경우에만 보여 줍니다.
+  d.apps=d.apps.filter(a=>!a.hidden||location.hash==='#'+a.id);
+  addEventListener('hashchange',()=>{if(location.hash.length>1&&!document.getElementById(location.hash.slice(1)))location.reload()});
   document.title=$('#title').textContent=d.title;
   $('#shelf').replaceChildren(...d.apps.map(a=>el('li',{},el('a',{href:'#'+a.id,onclick:()=>show('전체')},icon(a),el('span',{textContent:a.name})))));
   $('#list').replaceChildren(...d.apps.map(a=>{
