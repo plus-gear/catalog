@@ -565,6 +565,12 @@
      "text": "FFmpeg",
      "url": "https://ffmpeg.org"
     }
+   ],
+   "links": [
+    {
+     "label": "소스 코드 (GPL-3.0)",
+     "url": "https://github.com/plus-gear/sns-cliper"
+    }
    ]
   }
  ]
