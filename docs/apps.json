@@ -445,7 +445,8 @@
      "size": 37595,
      "sha256": "2444c06c45a48da8e018005c6bd31d03d104ff9a974fa5f7d8c8554c94078679"
     }
-   ]
+   ],
+   "hidden": true
   },
   {
    "id": "usb-debug",
