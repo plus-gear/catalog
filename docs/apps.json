@@ -1,0 +1,518 @@
+{
+ "repo": "plus-gear/catalog",
+ "title": "직접 만들어 쓰는 앱",
+ "apps": [
+  {
+   "id": "nasdrive",
+   "name": "NasDrive",
+   "category": "파일·NAS",
+   "platforms": [
+    "Windows"
+   ],
+   "version": "1.4.5",
+   "summary": "NAS를 탐색기의 드라이브로 연결합니다.",
+   "features": [
+    "Synology, ASUSTOR, WebDAV, Nextcloud, SMB, SFTP, FTP, S3 호환 저장소",
+    "집 밖에서는 도메인 주소로 자동 전환",
+    "저장한 파일은 PC에 먼저 두고 NAS로 올립니다"
+   ],
+   "requirements": "Windows 11 (x64, ARM64), WinFsp 드라이버",
+   "install": [
+    "PC에 맞는 설치 파일을 받아 실행합니다.",
+    "\"Windows의 PC 보호\" 창이 뜨면 추가 정보 → 실행을 누릅니다. 코드 서명이 없어 나오는 안내입니다.",
+    "앱이 안내하는 WinFsp 드라이버를 설치합니다."
+   ],
+   "tag": "nasdrive-v1.4.5",
+   "logo": "assets/nasdrive.png",
+   "screenshots": [],
+   "downloads": [
+    {
+     "label": "설치 파일 x64",
+     "file": "NasDrive-1.4.5-Setup-x64.zip",
+     "size": 12732891,
+     "sha256": "304a99ec3bfca2368cfd07ee039b97c9901627e07a1973b6bce4ab59824c4210"
+    },
+    {
+     "label": "설치 파일 ARM64",
+     "file": "NasDrive-1.4.5-Setup-arm64.zip",
+     "size": 11277725,
+     "sha256": "1f16665857318fc3f3220f6841f33701a085c099c4ffe439da0471ba404cc25d"
+    },
+    {
+     "label": "무설치 x64",
+     "file": "NasDrive-1.4.5-portable-x64.zip",
+     "size": 16008859,
+     "sha256": "ac56508037f06fc4a244ef8d37cd91b81a35d081a942118bed2372d01dd1ad8a"
+    },
+    {
+     "label": "무설치 ARM64",
+     "file": "NasDrive-1.4.5-portable-arm64.zip",
+     "size": 14568698,
+     "sha256": "7ab12768a5bd5dd2469a7cba3d510171785dd404e04e97342a99af20f0faf395"
+    }
+   ],
+   "credits": [
+    {
+     "text": "WinFsp (GPL v3, FLOSS 예외). 원본 설치 파일 포함",
+     "url": "https://github.com/winfsp/winfsp"
+    },
+    {
+     "text": "rclone (MIT)",
+     "url": "https://rclone.org"
+    },
+    {
+     "text": "Wails (MIT)",
+     "url": "https://wails.io"
+    },
+    {
+     "text": "Pretendard (SIL OFL 1.1)",
+     "url": "https://github.com/orioncactus/pretendard"
+    }
+   ]
+  },
+  {
+   "id": "clipmoa",
+   "name": "클립모아",
+   "category": "다운로드",
+   "platforms": [
+    "Windows"
+   ],
+   "version": "6.5",
+   "summary": "주소를 넣으면 영상과 음원을 받아 주는 다운로더입니다.",
+   "features": [
+    "yt-dlp 기반",
+    "재생목록과 채널에서 골라 받기",
+    "유튜브 화면의 다운로드 버튼(확장)"
+   ],
+   "requirements": "Windows",
+   "install": [
+    "압축을 풀고 설치 파일을 실행합니다.",
+    "\"Windows의 PC 보호\" 창이 뜨면 추가 정보 → 실행을 누릅니다. 코드 서명이 없어 나오는 안내입니다."
+   ],
+   "tag": "clipmoa-v6.5",
+   "logo": "assets/clipmoa.png",
+   "screenshots": [],
+   "downloads": [
+    {
+     "label": "설치 파일",
+     "file": "Clipmoa-Setup-6.5.zip",
+     "size": 119840153,
+     "sha256": "7d0164368a6690113b216237141938a5b1043df0ea323f12525f56cfef9a8b05"
+    }
+   ],
+   "credits": [
+    {
+     "text": "yt-dlp (Unlicense)",
+     "url": "https://github.com/yt-dlp/yt-dlp"
+    },
+    {
+     "text": "FFmpeg GPL 빌드 (GPL v3)",
+     "url": "https://ffmpeg.org"
+    },
+    {
+     "text": "FFmpeg 빌드와 소스 (BtbN)",
+     "url": "https://github.com/BtbN/FFmpeg-Builds"
+    },
+    {
+     "text": "Qt for Python, PySide6 (LGPL v3)",
+     "url": "https://doc.qt.io/qtforpython-6/"
+    },
+    {
+     "text": "Deno (MIT)",
+     "url": "https://deno.com"
+    },
+    {
+     "text": "Python (PSF License)",
+     "url": "https://www.python.org"
+    }
+   ]
+  },
+  {
+   "id": "photomover",
+   "name": "PhotoMover",
+   "category": "파일·NAS",
+   "platforms": [
+    "Windows"
+   ],
+   "version": "2.5.0",
+   "summary": "폰과 카메라 사진을 PC나 NAS로 옮기고 중복을 정리합니다.",
+   "features": [
+    "아이폰·갤럭시 USB 연결, 메모리카드",
+    "연도와 월을 골라 가져오기",
+    "중복 사진 정리"
+   ],
+   "requirements": "Windows 11 x64. HEIC 비교에는 HEIF 이미지 확장 필요",
+   "install": [
+    "압축을 풀고 설치 파일을 실행합니다.",
+    "\"Windows의 PC 보호\" 창이 뜨면 추가 정보 → 실행을 누릅니다. 코드 서명이 없어 나오는 안내입니다.",
+    "처음에는 몇 장만 \"복사\"로 시험한 뒤 \"이동\"을 사용하세요."
+   ],
+   "tag": "photomover-v2.5.0",
+   "logo": "assets/photomover.png",
+   "screenshots": [],
+   "downloads": [
+    {
+     "label": "설치 파일",
+     "file": "PhotoMover-2.5.0-Setup.zip",
+     "size": 69946934,
+     "sha256": "f1ff92df4b0d2f43a207c23bf673e0138c8a635377ff421bb8146bc7f43b4505"
+    }
+   ],
+   "credits": [
+    {
+     "text": "Pretendard (SIL OFL 1.1)",
+     "url": "https://github.com/orioncactus/pretendard"
+    },
+    {
+     "text": "Lucide 아이콘 (ISC)",
+     "url": "https://lucide.dev"
+    }
+   ]
+  },
+  {
+   "id": "ytdlp-button",
+   "name": "유튜브 yt-dlp 버튼",
+   "category": "다운로드",
+   "platforms": [
+    "브라우저 확장"
+   ],
+   "version": "1.2.1",
+   "summary": "유튜브 화면에 영상·음원 받기 버튼을 붙입니다.",
+   "features": [
+    "클립모아 없이 단독으로 동작",
+    "화질과 음원 형식 선택",
+    "받는 중에 다시 누르면 취소"
+   ],
+   "requirements": "Windows의 Chrome 또는 Edge",
+   "install": [
+    "압축을 지우지 않을 폴더에 풉니다.",
+    "install.bat을 실행합니다. yt-dlp, ffmpeg, Deno를 공식 배포처에서 받습니다.",
+    "chrome://extensions 또는 edge://extensions에서 개발자 모드를 켭니다.",
+    "extension 폴더를 불러오고 유튜브를 새로고침합니다."
+   ],
+   "tag": "ytdlp-button-v1.2.1",
+   "logo": "assets/ytdlp-button.png",
+   "screenshots": [],
+   "downloads": [
+    {
+     "label": "확장 ZIP",
+     "file": "youtube-ytdlp-button-v1.2.1.zip",
+     "size": 24779,
+     "sha256": "592ad9b5f79ca31e7121d61833243e27a98eadb8784ba580702e3bf5cc17a540"
+    }
+   ],
+   "credits": [
+    {
+     "text": "yt-dlp (Unlicense). 설치 때 공식 배포처에서 받습니다",
+     "url": "https://github.com/yt-dlp/yt-dlp"
+    },
+    {
+     "text": "FFmpeg. 설치 때 받습니다",
+     "url": "https://ffmpeg.org"
+    },
+    {
+     "text": "Deno (MIT). 설치 때 받습니다",
+     "url": "https://deno.com"
+    }
+   ]
+  },
+  {
+   "id": "insta-threads",
+   "name": "인스타·스레드 다운로더",
+   "category": "다운로드",
+   "platforms": [
+    "브라우저 확장"
+   ],
+   "version": "1.2.2",
+   "summary": "인스타그램과 스레드의 사진·영상을 받습니다.",
+   "features": [
+    "한 장만 또는 게시물 전체",
+    "게시물별 폴더 만들기",
+    "가로 버튼과 세로 목록 두 가지 모양"
+   ],
+   "requirements": "Chrome 또는 Edge",
+   "install": [
+    "압축을 지우지 않을 폴더에 풉니다.",
+    "chrome://extensions 또는 edge://extensions에서 개발자 모드를 켭니다.",
+    "manifest.json이 있는 폴더를 불러오고 열린 탭을 새로고침합니다."
+   ],
+   "tag": "insta-threads-v1.2.2",
+   "logo": "assets/insta-threads.png",
+   "screenshots": [],
+   "downloads": [
+    {
+     "label": "확장 ZIP",
+     "file": "insta-threads-downloader-v1.2.2.zip",
+     "size": 22682,
+     "sha256": "717d4bdadc85f0742d1cf20e00ab8b976beffee0fa5075cd46dd50c6bd98d17e"
+    }
+   ]
+  },
+  {
+   "id": "prompt-lab",
+   "name": "사진 프롬프트 현상소",
+   "category": "사진",
+   "platforms": [
+    "웹앱"
+   ],
+   "version": "",
+   "summary": "사진을 넣으면 Claude가 이미지 프롬프트를 뽑아 줍니다.",
+   "features": [
+    "내 PC에서만 접속",
+    "분석 지시문을 직접 고쳐 저장",
+    "보통(Sonnet)과 정밀(Opus) 선택"
+   ],
+   "requirements": "Python 3, Claude Code, Claude 구독. 사진은 분석을 위해 Anthropic으로 전송됩니다",
+   "install": [
+    "Python 3과 Claude Code를 설치하고 claude auth login으로 로그인합니다.",
+    "Windows는 start.bat, Mac은 sh start.command를 실행합니다."
+   ],
+   "tag": "prompt-lab-v1",
+   "logo": null,
+   "screenshots": [],
+   "downloads": [
+    {
+     "label": "ZIP",
+     "file": "zib_desktop.zip",
+     "size": 20640,
+     "sha256": "8eb37f0f2db5f4b612a80861184795dc9bd5407150b1d2c224c1f003f487ffac"
+    }
+   ]
+  },
+  {
+   "id": "nd-style",
+   "name": "CONTAX ND 픽처",
+   "category": "사진",
+   "platforms": [
+    "웹앱",
+    "스크립트"
+   ],
+   "version": "",
+   "summary": "사진에 ND 스타일 색감을 입힙니다.",
+   "features": [
+    "웹 페이지에서 바로 보정",
+    "폴더 일괄 보정 파이썬 스크립트",
+    "3D LUT(.cube)와 라이트룸 프로필(.xmp)"
+   ],
+   "requirements": "웹 브라우저. 스크립트는 Python, numpy, Pillow",
+   "install": [
+    "압축을 풀고 \"ND 스타일 웹앱.html\"을 브라우저로 엽니다."
+   ],
+   "tag": "nd-style-v1",
+   "logo": null,
+   "screenshots": [],
+   "downloads": [
+    {
+     "label": "ZIP",
+     "file": "nd-style.zip",
+     "size": 2736069,
+     "sha256": "68306e3aecaa087e375dff06f2eaf2707d839390bffde7a46f22399fbe7382b9"
+    }
+   ]
+  },
+  {
+   "id": "nurireader",
+   "name": "누리리더",
+   "category": "읽기",
+   "platforms": [
+    "Windows",
+    "Android"
+   ],
+   "version": "1.8.3",
+   "summary": "OPML과 NAS WebDAV 기반 RSS 리더입니다.",
+   "features": [
+    "OPML 가져오기와 내보내기",
+    "원하면 내 NAS로 여러 기기 동기화 (WebDAV만 지원)",
+    "데이터는 기기 안에 저장"
+   ],
+   "requirements": "Windows (x64, ARM64) 또는 Android 7.0 이상",
+   "install": [
+    "기기에 맞는 파일을 받아 실행합니다.",
+    "\"Windows의 PC 보호\" 창이 뜨면 추가 정보 → 실행을 누릅니다. 코드 서명이 없어 나오는 안내입니다.",
+    "폰에서 \"출처를 알 수 없는 앱 설치\"를 허용해야 할 수 있습니다."
+   ],
+   "tag": "nurireader-v1.8.3",
+   "logo": "assets/nurireader.png",
+   "screenshots": [],
+   "downloads": [
+    {
+     "label": "Windows x64",
+     "file": "NuriReader-1.8.3-win-x64-setup.exe",
+     "size": 111967513,
+     "sha256": "fb23aa9d65d9b4f2b41a2f6901548da11718d25dd3a519739228cb9147521e49"
+    },
+    {
+     "label": "Windows ARM64",
+     "file": "NuriReader-1.8.3-win-arm64-setup.exe",
+     "size": 104124991,
+     "sha256": "993ac7231de2411fb348dcffd7189949b6acfb80ce35bd3f4c5d260f471f75ed"
+    },
+    {
+     "label": "Android APK",
+     "file": "NuriReader-1.8.3-android-universal.apk",
+     "size": 6360091,
+     "sha256": "969422ec89c880590cc1abe497e19c3619ccac179bb23fe40994cf158d5d3ec5"
+    },
+    {
+     "label": "무설치 x64",
+     "file": "NuriReader-1.8.3-win-x64-portable.zip",
+     "size": 152149297,
+     "sha256": "36221e7a73eea768efafb4f61a64bb9c062fb523c6da7b8229d25e14589d4ea1"
+    },
+    {
+     "label": "무설치 ARM64",
+     "file": "NuriReader-1.8.3-win-arm64-portable.zip",
+     "size": 150105736,
+     "sha256": "568e03211f4286ef8fa0420e68a193eeeefc4e3d99844b3ea106f3e9c3c5285b"
+    }
+   ],
+   "links": [],
+   "credits": [
+    {
+     "text": "Electron (MIT)",
+     "url": "https://www.electronjs.org"
+    },
+    {
+     "text": "Pretendard (SIL OFL 1.1)",
+     "url": "https://github.com/orioncactus/pretendard"
+    },
+    {
+     "text": "Lucide 아이콘 (ISC)",
+     "url": "https://lucide.dev"
+    }
+   ]
+  },
+  {
+   "id": "portraiton",
+   "name": "Portraiton",
+   "category": "사진",
+   "platforms": [
+    "Android"
+   ],
+   "version": "3.18",
+   "summary": "안드로이드에서 쓰는 인물 사진 보정 앱입니다.",
+   "features": [
+    "피부, 얼굴선, 몸매 보정",
+    "필름·카메라 느낌 필터와 커스텀톤",
+    "편집 내용 임시 자동 저장"
+   ],
+   "requirements": "Android 10 이상",
+   "install": [
+    "APK를 폰으로 받아 설치합니다.",
+    "폰에서 \"출처를 알 수 없는 앱 설치\"를 허용해야 할 수 있습니다."
+   ],
+   "tag": "portraiton-v3.18",
+   "logo": "assets/portraiton.png",
+   "screenshots": [],
+   "downloads": [
+    {
+     "label": "APK",
+     "file": "portraiton-v3.18.apk",
+     "size": 35373891,
+     "sha256": "c83666a4338029dbff220425bf5ccaf762af5efae59535426364a84e45b5c1d2"
+    }
+   ]
+  },
+  {
+   "id": "friend-tab-cover",
+   "name": "친구탭 가림막",
+   "category": "폰 도구",
+   "platforms": [
+    "Android"
+   ],
+   "version": "1.10",
+   "summary": "메신저의 친구 탭을 가리고 터치를 막습니다.",
+   "features": [
+    "메인 화면에서만 표시되고 채팅방에서는 숨김",
+    "투명 차단 색상 선택",
+    "메신저 회사의 공식 앱이 아닙니다"
+   ],
+   "requirements": "Android, 화면 위에 표시 권한 등 앱이 안내하는 권한",
+   "install": [
+    "APK를 설치합니다.",
+    "폰에서 \"출처를 알 수 없는 앱 설치\"를 허용해야 할 수 있습니다.",
+    "앱이 안내하는 권한을 켭니다."
+   ],
+   "tag": "friend-tab-cover-v1.10",
+   "logo": "assets/friend-tab-cover.svg",
+   "screenshots": [],
+   "downloads": [
+    {
+     "label": "APK",
+     "file": "friend-tab-cover-v1.10.apk",
+     "size": 37596,
+     "sha256": "9a23b19ac7d1f02b0f3561e03cc18552c04e34c80e747016a5d51b8d219893e5"
+    }
+   ]
+  },
+  {
+   "id": "usb-debug",
+   "name": "USB 디버깅 바로가기",
+   "category": "폰 도구",
+   "platforms": [
+    "Android"
+   ],
+   "version": "1.1",
+   "summary": "아이콘을 누르면 USB 디버깅이 켜지고 꺼집니다.",
+   "features": [
+    "홈 화면에서 한 번에 전환",
+    "권한이 없으면 개발자 옵션을 대신 열기"
+   ],
+   "requirements": "Android, 처음 한 번 PC와 adb 필요",
+   "install": [
+    "APK를 설치합니다.",
+    "PC에 폰을 연결하고 한 번만 실행합니다: adb shell pm grant com.hoon.usbdebug android.permission.WRITE_SECURE_SETTINGS"
+   ],
+   "tag": "usb-debug-v1.1",
+   "logo": null,
+   "screenshots": [],
+   "downloads": [
+    {
+     "label": "APK",
+     "file": "usb-debug-shortcut-v1.1.apk",
+     "size": 13057,
+     "sha256": "614ec247d2b11c48b1214b416722009cd22e2acfecc7d271b895404f3b650935"
+    }
+   ],
+   "links": [
+    {
+     "label": "Android SDK 플랫폼 도구 (구글 공식)",
+     "url": "https://developer.android.com/tools/releases/platform-tools"
+    }
+   ]
+  },
+  {
+   "id": "nasshot",
+   "name": "NAS Shot",
+   "category": "파일·NAS",
+   "platforms": [
+    "Android"
+   ],
+   "version": "0.3.9",
+   "summary": "폰 사진과 영상을 NAS로 보냅니다. WebDAV 전용입니다.",
+   "features": [
+    "접속 방식은 WebDAV만 지원 (SMB, FTP 미지원)",
+    "폴더 이름을 기준으로 동기화",
+    "백그라운드 전송",
+    "원본 촬영 위치 정보 접근 지원"
+   ],
+   "requirements": "Android, WebDAV를 켠 NAS",
+   "install": [
+    "APK를 설치합니다.",
+    "폰에서 \"출처를 알 수 없는 앱 설치\"를 허용해야 할 수 있습니다.",
+    "NAS의 WebDAV 주소, 포트, 계정을 넣고 사진 권한을 허용합니다."
+   ],
+   "tag": "nasshot-v0.3.9",
+   "logo": "assets/nasshot.svg",
+   "screenshots": [],
+   "downloads": [
+    {
+     "label": "APK",
+     "file": "NASShot-0.3.9.apk",
+     "size": 3507623,
+     "sha256": "9243b50d4f098527618d822881a3c1749368930e506debdd044099c2446dc9a1"
+    }
+   ]
+  }
+ ]
+}
