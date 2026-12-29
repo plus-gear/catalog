@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>다운로드 수</title>
+<style>
+:root{--bg:#eef1f4;--panel:#fff;--ink:#17212b;--sub:#55636f;--line:#c9d1da;--act:#2747d4}
+@media(prefers-color-scheme:dark){:root{--bg:#131a22;--panel:#1b2530;--ink:#e8edf2;--sub:#9dabb8;--line:#33414f;--act:#8aa0ff}}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif;word-break:keep-all}
+main{max-width:640px;margin:0 auto;padding:40px 20px}
+h1{margin:0 0 4px;font-size:1.8rem}
+p{margin:0 0 20px;color:var(--sub)}
+table{width:100%;border-collapse:collapse;background:var(--panel);border-radius:8px}
+td,th{padding:10px 14px;text-align:left;border-bottom:1px solid var(--line);vertical-align:top}
+td+td,th+th{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+small{display:block;color:var(--sub);overflow-wrap:anywhere}
+em{font-style:normal;color:var(--act);margin-left:6px}
+</style>
+</head>
+<body>
+<main>
+<h1>다운로드 수</h1>
+<p id="info">불러오는 중입니다.</p>
+<table id="t"></table>
+</main>
+<script>
+const el=(t,p={},...k)=>{const e=Object.assign(document.createElement(t),p);e.append(...k.filter(Boolean));return e};
+const json=u=>fetch(u,{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.json()});
+json('../apps.json').then(async d=>{
+  const rel=await json(`https://api.github.com/repos/${d.repo}/releases?per_page=100`);
+  let prev={};try{prev=JSON.parse(localStorage.getItem('count'))||{}}catch{}
+  const now={at:new Date().toLocaleString('ko-KR'),n:{}};
+  const rows=d.apps.map(a=>{
+    // 이전 버전 Release도 같은 앱에 합칩니다.
+    const files=rel.filter(r=>r.tag_name.replace(/-v[\d.]+$/,'')===a.tag.replace(/-v[\d.]+$/,'')).flatMap(r=>r.assets);
+    const sum=files.reduce((s,f)=>s+f.download_count,0);now.n[a.id]=sum;
+    return {a,files,sum};
+  }).sort((x,y)=>y.sum-x.sum);
+  const plus=n=>n>0?el('em',{textContent:'+'+n}):null;
+  const total=rows.reduce((s,r)=>s+r.sum,0);
+  document.getElementById('info').textContent=`전체 ${total}건`+(prev.at?`. 파란 숫자는 ${prev.at} 이후 늘어난 수입니다.`:'');
+  document.getElementById('t').replaceChildren(el('tr',{},el('th',{textContent:'앱'}),el('th',{textContent:'받은 수'})),
+    ...rows.map(r=>el('tr',{},
+      el('td',{},r.a.name,...r.files.map(f=>el('small',{textContent:`${f.name}: ${f.download_count}`}))),
+      el('td',{},String(r.sum),plus(prev.n?r.sum-(prev.n[r.a.id]||0):0)))));
+  localStorage.setItem('count',JSON.stringify(now));
+}).catch(e=>{document.getElementById('info').textContent=e===403?'GitHub 조회 한도(1시간 60회)를 넘었습니다. 잠시 뒤 새로고침해 주세요.':'숫자를 불러오지 못했습니다. 새로고침해 주세요.'});
+</script>
+</body>
+</html>
