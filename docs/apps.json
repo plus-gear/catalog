@@ -320,7 +320,7 @@
     "Android"
    ],
    "version": "1.8.3",
-   "summary": "OPML과 NAS WebDAV 기반 RSS 리더입니다.",
+   "summary": "OPML과 NAS WebDAV 기반 RSS 리더입니다.\n자체 제작 앱이므로 설치 시 구글플레이 프로텍트 허용이 필요하므로, 신중히 고려하시고 설치하세요.",
    "features": [
     "OPML 가져오기와 내보내기",
     "원하면 내 NAS로 여러 기기 동기화 (WebDAV만 지원)",
