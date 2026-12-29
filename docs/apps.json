@@ -171,7 +171,7 @@
   },
   {
    "id": "ytdlp-button",
-   "name": "유튜브 yt-dlp 버튼",
+   "name": "유튜브 영상 음악 받기 버튼",
    "category": "다운로드",
    "platforms": [
     "브라우저 확장"
