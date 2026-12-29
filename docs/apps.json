@@ -77,11 +77,12 @@
    "platforms": [
     "Windows"
    ],
-   "version": "6.5",
+   "version": "6.6",
    "summary": "주소를 넣으면 영상과 음원을 받아 주는 다운로더입니다.",
    "features": [
     "yt-dlp 기반",
     "재생목록과 채널에서 골라 받기",
+    "창에 주소를 끌어다 놓아 추가",
     "유튜브 화면의 다운로드 버튼(확장)"
    ],
    "requirements": "Windows",
@@ -89,15 +90,15 @@
     "압축을 풀고 설치 파일을 실행합니다.",
     "\"Windows의 PC 보호\" 창이 뜨면 추가 정보 → 실행을 누릅니다. 코드 서명이 없어 나오는 안내입니다."
    ],
-   "tag": "clipmoa-v6.5",
+   "tag": "clipmoa-v6.6",
    "logo": "assets/clipmoa.png",
    "screenshots": [],
    "downloads": [
     {
      "label": "설치 파일",
-     "file": "Clipmoa-Setup-6.5.zip",
-     "size": 119840153,
-     "sha256": "7d0164368a6690113b216237141938a5b1043df0ea323f12525f56cfef9a8b05"
+     "file": "Clipmoa-Setup-6.6.zip",
+     "size": 119813780,
+     "sha256": "d194ab1fe16cbfefc6608a5c894147d138d352acaece6c8441d6b306d51194e5"
     }
    ],
    "credits": [
