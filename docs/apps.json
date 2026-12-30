@@ -491,7 +491,7 @@
    "platforms": [
     "Android"
    ],
-   "version": "0.3.9",
+   "version": "0.3.11",
    "summary": "폰 사진과 영상을 NAS로 보냅니다. WebDAV 전용입니다.",
    "features": [
     "접속 방식은 WebDAV만 지원 (SMB, FTP 미지원)",
@@ -505,15 +505,15 @@
     "폰에서 \"출처를 알 수 없는 앱 설치\"를 허용해야 할 수 있습니다.",
     "NAS의 WebDAV 주소, 포트, 계정을 넣고 사진 권한을 허용합니다."
    ],
-   "tag": "nasshot-v0.3.9",
+   "tag": "nasshot-v0.3.11",
    "logo": "assets/nasshot.svg",
    "screenshots": [],
    "downloads": [
     {
      "label": "APK",
-     "file": "NASShot-0.3.9.apk",
-     "size": 3507623,
-     "sha256": "9243b50d4f098527618d822881a3c1749368930e506debdd044099c2446dc9a1"
+     "file": "NASShot-0.3.11.apk",
+     "size": 3524011,
+     "sha256": "f12569522819a36861d34a4a86ab4d12ab6a2587be02d73eaf3ccd32c28f0b09"
     }
    ]
   },
