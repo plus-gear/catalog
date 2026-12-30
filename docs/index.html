@@ -100,9 +100,11 @@ fetch('apps.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw r.status;return r.
       ...(a.links||[]).map(l=>el('p',{},el('a',{href:l.url,textContent:l.label}))),
       ...(a.credits?[el('h3',{textContent:'사용한 오픈소스'}),el('ul',{},...a.credits.map(c=>el('li',{},el('a',{href:c.url,textContent:c.text}))))]:[]),
       el('h3',{textContent:'SHA-256'}),...a.downloads.map(f=>el('p',{className:'hash',textContent:`${f.file}  ${f.sha256||''}`})));
+    const notes=(a.notes||[]).length?el('details',{},el('summary',{textContent:'업데이트 내역'}),
+      ...a.notes.flatMap(n=>[el('h3',{textContent:[n.version&&'버전 '+n.version,n.date].filter(Boolean).join(', ')}),list('ul',n.items)])):null;
     const shots=a.screenshots.length?el('div',{className:'shots'},...a.screenshots.map((s,i)=>el('img',{src:s,alt:`${a.name} 화면 ${i+1}`,loading:'lazy'}))):null;
     const s=el('article',{id:a.id},icon(a),el('div',{},el('h2',{textContent:a.name}),el('p',{className:'meta',textContent:[a.platforms.join(', '),a.version&&'버전 '+a.version].filter(Boolean).join(' / ')})),
-      el('div',{className:'body'},el('p',{textContent:a.summary}),dl,more,shots));
+      el('div',{className:'body'},el('p',{textContent:a.summary}),dl,more,notes,shots));
     s.dataset.p=a.platforms.join('|');return s}));
   const names=['전체',...new Set(d.apps.flatMap(a=>a.platforms))];
   $('#filters').replaceChildren(...names.map(n=>el('button',{type:'button',textContent:n,onclick:()=>show(n)})));
