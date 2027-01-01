@@ -77,7 +77,7 @@
    "platforms": [
     "Windows"
    ],
-   "version": "6.6",
+   "version": "6.7",
    "summary": "주소를 넣으면 유튭 인스타 스래드의 영상과 음원을 받아 주는 다운로더입니다.",
    "features": [
     "yt-dlp 기반",
@@ -90,15 +90,21 @@
     "압축을 풀고 설치 파일을 실행합니다.",
     "\"Windows의 PC 보호\" 창이 뜨면 추가 정보 → 실행을 누릅니다. 코드 서명이 없어 나오는 안내입니다."
    ],
-   "tag": "clipmoa-v6.6",
+   "tag": "clipmoa-v6.7",
    "logo": "assets/clipmoa.png",
    "screenshots": [],
    "downloads": [
     {
      "label": "설치 파일",
-     "file": "Clipmoa-Setup-6.6.zip",
-     "size": 119813780,
-     "sha256": "d194ab1fe16cbfefc6608a5c894147d138d352acaece6c8441d6b306d51194e5"
+     "file": "Clipmoa-Setup-6.7.zip",
+     "size": 119873140,
+     "sha256": "f2003925475c3b53b4af8cbee4f110a29624cfbda53c2ecb47f79ff05ddd568b"
+    },
+    {
+     "label": "업데이트 파일 (이미 설치한 PC용)",
+     "file": "Clipmoa-Update-6.7.zip",
+     "size": 15835298,
+     "sha256": "cb87ab788256d29ef32195b6a5f2a4319cc0dd50de3e7830ee5b32b8f8b7cf9a"
     }
    ],
    "credits": [
@@ -125,6 +131,16 @@
     {
      "text": "Python (PSF License)",
      "url": "https://www.python.org"
+    }
+   ],
+   "notes": [
+    {
+     "version": "6.7",
+     "date": "2027-01-01",
+     "items": [
+      "새 버전이 나오면 앱에서 알려 주고, [업데이트]를 누르면 받아서 설치합니다",
+      "설정에서 새 버전을 직접 확인하거나 자동 확인을 끌 수 있습니다"
+     ]
     }
    ]
   },
