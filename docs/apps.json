@@ -590,8 +590,7 @@
    "name": "새 탭 · 시작 페이지",
    "category": "브라우저",
    "platforms": [
-    "Windows",
-    "macOS"
+    "브라우저 확장"
    ],
    "version": "1.0.0",
    "summary": "Edge에서 새 탭을 열 때와 브라우저를 시작할 때 지정한 페이지를 여는 확장입니다.",
